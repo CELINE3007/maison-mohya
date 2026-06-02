@@ -1,0 +1,73 @@
+GUIDE DES PHOTOS — MAISON MOHYA   (mis à jour le 2026-06-02)
+============================================================
+
+Déposez vos photos dans CE dossier "images/" en respectant EXACTEMENT
+les noms de fichiers ci-dessous (en minuscules, terminés par .jpg).
+
+Tant qu'un fichier est absent, le site affiche automatiquement une photo
+de secours. Dès que vous ajoutez le fichier au bon nom, il remplace la
+photo de secours SANS rien modifier dans le code. Rechargez la page
+(Cmd+R) pour voir le changement.
+
+Conseil : photos lumineuses, nettes, au format PAYSAGE.
+
+====================================================================
+PAGE D'ACCUEIL  (index.html)
+====================================================================
+  institut-hero.jpg        Grande photo du hero (vue large de l'institut)
+  institut-portrait.jpg    Section "Maison Mohya, une histoire de passion"
+                           => mettez ici la PHOTO DE LA GERANTE
+  institut-rdv.jpg         Section "Prenez rendez-vous" (photo d'ambiance)
+  avant.jpg                Photo AVANT (comparateur avant/après)
+  apres.jpg                Photo APRES (comparateur avant/après)
+
+  Vignettes des 4 prestations (liste "Nos prestations") :
+  presta-regard.jpg        Beauté du Regard
+  presta-visage.jpg        Soins Visage
+  presta-levres.jpg        Maquillage Semi-Permanent
+  presta-complete.jpg      Beauté Complète
+
+  PHOTOS VOLANTES (les 4 petites images décoratives qui flottent
+  dans la section "Un institut pensé pour vous") :
+  volante-1.jpg            Photo volante en haut à gauche
+  volante-2.jpg            Photo volante en haut à droite
+                           (réutilisée aussi sur mobile)
+  volante-3.jpg            Photo volante en bas à gauche
+                           (réutilisée aussi sur mobile)
+  volante-4.jpg            Photo volante en bas à droite
+  => Vous pouvez changer chacune indépendamment, sans toucher au code.
+
+  faq-illustration.jpg     Encart photo de la section "Questions fréquentes"
+                           (dissociée des photos volantes : se gère seule)
+
+====================================================================
+PAGE Beauté du Regard  (prestation-regard.html)
+====================================================================
+  regard-microblading.jpg
+  regard-shading.jpg
+  regard-extensions.jpg
+  regard-rehaussement.jpg
+
+====================================================================
+PAGE Soins Visage  (prestation-visage.html)
+====================================================================
+  visage-nanoneedling.jpg
+  visage-dermaplaning.jpg
+  visage-antiage.jpg
+  visage-diagnostic.jpg
+
+====================================================================
+PAGE Maquillage Semi-Permanent  (prestation-levres.html)
+====================================================================
+  levres-lipblush.jpg
+  levres-bblips.jpg
+  levres-contour.jpg
+  levres-graindebeaute.jpg
+
+====================================================================
+PAGE Beauté Complète  (prestation-complete.html)
+====================================================================
+  complete-ongles.jpg
+  complete-laser.jpg
+  complete-dentaire.jpg
+  complete-massage.jpg

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Mohya | Institut de Beauté Haut de Gamme à Longwy</title>
+  <meta name="description" content="Institut de beauté premium à Longwy. Microblading, soins visage experts, beauté du regard, maquillage semi-permanent, épilation laser et bien-être." />
+  <meta property="og:title" content="Maison Mohya | Institut de Beauté Haut de Gamme à Longwy" />
+  <meta property="og:description" content="Institut de beauté premium à Longwy. Une expérience beauté sur-mesure, raffinée et experte." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/config.js"></script>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body class="font-sans selection:bg-powder/50 overflow-x-hidden">
+
+  <!-- ============ NAV ============ -->
+  <header class="fixed top-0 inset-x-0 z-50 px-4">
+    <nav id="floatNav" class="float-nav max-w-6xl mx-auto mt-5 rounded-full h-16 px-6 lg:px-8 flex items-center justify-between">
+      <ul class="hidden lg:flex items-center gap-8 text-[12px] tracking-[0.14em] uppercase text-cocoa/75 font-medium flex-1">
+        <li><a href="#accueil" class="nav-link">Accueil</a></li>
+        <li><a href="#apropos" class="nav-link">À propos</a></li>
+        <li><a href="#prestations" class="nav-link">Prestations</a></li>
+        <li><a href="#avis" class="nav-link">Avis</a></li>
+      </ul>
+      <a href="#accueil" class="font-display text-xl lg:text-2xl tracking-[0.06em] text-cocoa flex-1 text-center">Maison <span class="text-chestnut italic">Mohya</span></a>
+      <div class="flex-1 flex justify-end items-center gap-3">
+        <a href="https://www.planity.com/maison-mohya-54400-longwy" target="_blank" rel="noopener"
+           class="btn-pill hidden sm:inline-flex bg-cocoa text-cream text-[11px] tracking-[0.16em] uppercase pl-6 pr-2 py-2 font-medium">
+          Prendre RDV <span class="ico bg-cream/15"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+        <button id="burger" class="burger lg:hidden" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="mobileOverlay" class="mobile-overlay lg:hidden flex flex-col items-center justify-center gap-7 text-center">
+    <a href="#accueil" class="font-display text-4xl text-cocoa">Accueil</a>
+    <a href="#apropos" class="font-display text-4xl text-cocoa">À propos</a>
+    <a href="#prestations" class="font-display text-4xl text-cocoa">Prestations</a>
+    <a href="#avis" class="font-display text-4xl text-cocoa">Avis</a>
+    <a href="https://www.planity.com/maison-mohya-54400-longwy" target="_blank" rel="noopener" class="mt-4 bg-cocoa text-cream px-8 py-4 rounded-full text-xs tracking-[0.16em] uppercase">Prendre RDV</a>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section id="accueil" class="px-3 sm:px-4 pt-24 pb-40">
+    <div class="hero-panel mx-auto max-w-[1500px] h-[78vh] min-h-[560px]">
+      <img class="bg" src="images/institut-hero.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=2000&q=80'" alt="Institut Maison Mohya">
+      <div class="absolute inset-0 bg-gradient-to-b from-cocoa/35 via-cocoa/15 to-cocoa/45"></div>
+
+      <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-6">
+        <p class="reveal text-cream/85 text-[11px] tracking-luxe uppercase mb-6">Institut de beauté · Longwy</p>
+        <h1 class="font-display text-cream text-5xl sm:text-7xl lg:text-8xl leading-[0.98] font-medium">
+          <span class="hero-title-word">Sublimez</span><br>
+          <span class="hero-title-word italic font-normal">votre beauté.</span>
+        </h1>
+        <p class="reveal reveal-d2 mt-7 text-cream/85 font-serif text-xl sm:text-2xl max-w-xl leading-relaxed">
+          Sabrina et Alyssia vous accueillent dans un cadre raffiné pour une expérience beauté sur-mesure.
+        </p>
+        <a href="https://www.planity.com/maison-mohya-54400-longwy" target="_blank" rel="noopener"
+           class="btn-pill reveal reveal-d3 mt-9 bg-cream text-cocoa text-[11px] tracking-[0.16em] uppercase pl-7 pr-2 py-3 font-semibold">
+          Prendre rendez-vous <span class="ico bg-cocoa/10"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+
+      <!-- roue de bulles rotative -->
+      <div class="fan" id="bubbleWheel">
+        <div class="fan-arm" style="--a:-150deg"><div class="fan-cap"><div class="ph"><img src="images/presta-regard.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:-120deg"><div class="fan-cap"><div class="ph"><img src="images/regard-rehaussement.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:-90deg"><div class="fan-cap"><div class="ph"><img src="images/visage-dermaplaning.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:-60deg"><div class="fan-cap"><div class="ph"><img src="images/visage-nanoneedling.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:-30deg"><div class="fan-cap"><div class="ph"><img src="images/levres-lipblush.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:0deg"><div class="fan-cap"><div class="ph"><img src="images/visage-antiage.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:30deg"><div class="fan-cap"><div class="ph"><img src="images/complete-ongles.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:60deg"><div class="fan-cap"><div class="ph"><img src="images/complete-laser.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:90deg"><div class="fan-cap"><div class="ph"><img src="images/complete-massage.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:120deg"><div class="fan-cap"><div class="ph"><img src="images/regard-microblading.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:150deg"><div class="fan-cap"><div class="ph"><img src="images/levres-bblips.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+        <div class="fan-arm" style="--a:180deg"><div class="fan-cap"><div class="ph"><img src="images/complete-massage.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=200&q=80'"></div></div></div>
+      </div>
+    </div>
+    <p class="text-center mt-44 sm:mt-36 text-cocoa/55 text-[11px] tracking-luxe uppercase">✦ Explorez notre gamme de traitements</p>
+  </section>
+
+  <!-- ============ INSTITUT PENSÉ POUR VOUS (images flottantes) ============ -->
+  <section id="apropos" class="relative px-6 lg:px-10 py-24 lg:py-32 max-w-6xl mx-auto">
+    <div class="relative text-center max-w-2xl mx-auto z-10">
+      <p class="reveal inline-block rounded-full px-4 py-1.5 bg-white/60 border border-chestnut/15 text-chestnut text-[10px] tracking-luxe uppercase mb-7">✦ Institut de beauté · Longwy</p>
+      <h2 class="reveal reveal-d1 font-display text-4xl sm:text-6xl leading-[1.05] text-cocoa">Un institut pensé pour vous.</h2>
+      <p class="reveal reveal-d2 mt-7 font-serif text-2xl sm:text-3xl text-cocoa/70 leading-snug">Une large gamme de prestations pour prendre soin de vous, de la tête aux pieds.</p>
+      <div class="reveal reveal-d3 mt-9 inline-flex items-center gap-3">
+        <span class="w-10 h-10 rounded-full bg-chestnut text-cream flex items-center justify-center font-display text-sm">5.0</span>
+        <span class="text-gold tracking-[0.2em]">★★★★★</span>
+        <span class="text-cocoa/55 text-sm">22 avis · Planity</span>
+      </div>
+    </div>
+
+    <!-- images flottantes en parallaxe -->
+    <div class="hidden lg:block">
+      <div class="float-img absolute top-0 left-0 w-52 h-40" data-parallax="0.12"><img src="images/volante-1.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+      <div class="float-img absolute top-8 right-0 w-44 h-52" data-parallax="0.18"><img src="images/volante-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+      <div class="float-img absolute bottom-4 left-6 w-44 h-44" data-parallax="0.22"><img src="images/volante-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+      <div class="float-img absolute bottom-0 right-8 w-52 h-40" data-parallax="0.15"><img src="images/volante-4.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+    </div>
+    <!-- version mobile : rangée d'images -->
+    <div class="grid grid-cols-2 gap-3 mt-12 lg:hidden">
+      <div class="float-img h-36"><img src="images/volante-3.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+      <div class="float-img h-36"><img src="images/volante-2.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=500&q=80'" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ============ NOS PRESTATIONS (liste éditoriale) ============ -->
+  <section id="prestations" class="px-6 lg:px-10 py-20 lg:py-28">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="reveal inline-block rounded-full px-4 py-1.5 bg-powder/40 text-chestnut text-[10px] tracking-luxe uppercase mb-5">✦ Nos soins</p>
+        <h2 class="reveal reveal-d1 font-display text-5xl lg:text-7xl text-cocoa">Nos prestations</h2>
+      </div>
+
+      <!-- Ligne 1 -->
+      <a href="prestation-regard.html" class="reveal presta-row group block py-10 lg:py-12">
+        <div class="flex items-center justify-between gap-6">
+          <h3 class="row-title font-display text-3xl lg:text-5xl text-cocoa">Beauté du Regard</h3>
+          <div class="hidden md:flex flex-col items-end text-right shrink-0">
+            <p class="font-serif text-lg text-cocoa/55">Microblading · Shading · Extensions · Rehaussement</p>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] tracking-[0.16em] uppercase text-chestnut border border-chestnut/30 rounded-full px-5 py-2 group-hover:bg-chestnut group-hover:text-cream transition-all duration-500">Voir le détail <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </div>
+        <p class="md:hidden font-serif text-base text-cocoa/55 mt-2">Microblading · Shading · Extensions · Rehaussement</p>
+      </a>
+
+      <!-- Ligne 2 -->
+      <a href="prestation-visage.html" class="reveal presta-row group block py-10 lg:py-12">
+        <div class="flex items-center justify-between gap-6">
+          <h3 class="row-title font-display text-3xl lg:text-5xl text-cocoa">Soins Visage Expert</h3>
+          <div class="hidden md:flex flex-col items-end text-right shrink-0">
+            <p class="font-serif text-lg text-cocoa/55">Nanoneedling · Dermaplaning · Anti-âge · Diagnostic</p>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] tracking-[0.16em] uppercase text-chestnut border border-chestnut/30 rounded-full px-5 py-2 group-hover:bg-chestnut group-hover:text-cream transition-all duration-500">Voir le détail <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </div>
+        <p class="md:hidden font-serif text-base text-cocoa/55 mt-2">Nanoneedling · Dermaplaning · Anti-âge · Diagnostic</p>
+      </a>
+
+      <!-- Ligne 3 -->
+      <a href="prestation-levres.html" class="reveal presta-row group block py-10 lg:py-12">
+        <div class="flex items-center justify-between gap-6">
+          <h3 class="row-title font-display text-3xl lg:text-5xl text-cocoa">Maquillage Semi-Permanent</h3>
+          <div class="hidden md:flex flex-col items-end text-right shrink-0">
+            <p class="font-serif text-lg text-cocoa/55">Lip Blush · BB Lips · Contour lèvres · Grain de beauté</p>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] tracking-[0.16em] uppercase text-chestnut border border-chestnut/30 rounded-full px-5 py-2 group-hover:bg-chestnut group-hover:text-cream transition-all duration-500">Voir le détail <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </div>
+        <p class="md:hidden font-serif text-base text-cocoa/55 mt-2">Lip Blush · BB Lips · Contour lèvres · Grain de beauté</p>
+      </a>
+
+      <!-- Ligne 4 -->
+      <a href="prestation-complete.html" class="reveal presta-row group block py-10 lg:py-12">
+        <div class="flex items-center justify-between gap-6">
+          <h3 class="row-title font-display text-3xl lg:text-5xl text-cocoa">Beauté Complète</h3>
+          <div class="hidden md:flex flex-col items-end text-right shrink-0">
+            <p class="font-serif text-lg text-cocoa/55">Ongles · Épilation laser · Blanchiment dentaire · Massages</p>
+            <span class="mt-3 inline-flex items-center gap-2 text-[11px] tracking-[0.16em] uppercase text-chestnut border border-chestnut/30 rounded-full px-5 py-2 group-hover:bg-chestnut group-hover:text-cream transition-all duration-500">Voir le détail <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+          </div>
+        </div>
+        <p class="md:hidden font-serif text-base text-cocoa/55 mt-2">Ongles · Épilation laser · Blanchiment dentaire · Massages</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ HISTOIRE DE PASSION ============ -->
+  <section class="px-3 sm:px-4 py-10 lg:py-16">
+    <div class="mx-auto max-w-[1500px] rounded-[2.5rem] bg-gradient-to-br from-sand/50 to-powder/40 overflow-hidden grid lg:grid-cols-2">
+      <div class="reveal relative h-80 lg:h-auto min-h-[460px]">
+        <img src="images/institut-portrait.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1000&q=80'" alt="Maison Mohya" class="absolute inset-0 w-full h-full object-contain object-center">
+      </div>
+      <div class="reveal reveal-d1 p-10 lg:p-16 flex flex-col justify-center">
+        <p class="text-[10px] tracking-luxe uppercase text-chestnut mb-6">✦ L'excellence des soins</p>
+        <h2 class="font-display text-4xl lg:text-6xl leading-[1.05] text-cocoa mb-8">Maison Mohya,<br>c'est une histoire<br>de <span class="italic text-chestnut">passion.</span></h2>
+        <div class="font-serif text-xl text-cocoa/70 leading-relaxed space-y-4 max-w-md">
+          <p>Sabrina a créé cet espace avec une conviction : la beauté mérite mieux que la routine.</p>
+          <p>Situées au cœur de Longwy, à deux pas du Luxembourg et de la Belgique, elles accueillent chaque cliente dans un cadre raffiné. Exigence, douceur et précision sont leur signature.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNOLOGIE — AVANT / APRÈS ============ -->
+  <section class="px-6 lg:px-10 py-24 lg:py-32 max-w-6xl mx-auto">
+    <div class="text-center mb-16">
+      <p class="reveal inline-block rounded-full px-4 py-1.5 bg-powder/40 text-chestnut text-[10px] tracking-luxe uppercase mb-5">✦ Pourquoi nous choisir</p>
+      <h2 class="reveal reveal-d1 font-display text-4xl lg:text-6xl leading-[1.05] text-cocoa">Votre institut à la<br>pointe de la <span class="italic text-chestnut">technologie.</span></h2>
+    </div>
+    <div class="grid lg:grid-cols-2 gap-6 items-stretch">
+      <!-- carte analyse (placée en premier) -->
+      <div class="reveal relative rounded-[1.6rem] overflow-hidden h-80 lg:h-[460px]">
+        <img src="images/visage-diagnostic.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80'" alt="Skin diagnostic" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 to-transparent"></div>
+        <div class="absolute bottom-0 p-10">
+          <h3 class="font-display text-3xl lg:text-4xl text-cream leading-tight">Nous analysons votre peau pour vous proposer des traitements adaptés.</h3>
+          <a href="prestation-visage.html" class="btn-pill mt-6 bg-cream text-cocoa text-[11px] tracking-[0.16em] uppercase pl-6 pr-2 py-2.5 font-medium">Découvrir <span class="ico bg-cocoa/10"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a>
+        </div>
+      </div>
+      <!-- avant / après -->
+      <div class="reveal reveal-d1 ba-slider h-80 lg:h-[460px]">
+        <span class="ba-label left-4">Avant</span>
+        <img src="images/avant.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=900&q=80'" alt="Avant">
+        <div class="ba-after"><div class="ba-after-inner">
+          <span class="ba-label right-4">Après</span>
+          <img src="images/apres.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80'" alt="Après">
+        </div></div>
+        <div class="ba-handle"><span class="knob"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ (éditoriale) ============ -->
+  <section id="faq" class="px-6 lg:px-10 py-20 lg:py-28">
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+      <div class="reveal lg:sticky lg:top-28">
+        <p class="inline-block rounded-full px-4 py-1.5 bg-powder/40 text-chestnut text-[10px] tracking-luxe uppercase mb-6">✦ FAQ</p>
+        <h2 class="font-display text-5xl lg:text-7xl text-cocoa leading-[1.02]">Questions<br>fréquentes</h2>
+        <div class="mt-10 relative rounded-[1.6rem] overflow-hidden h-60">
+          <img src="images/faq-illustration.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80'" alt="" class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-cocoa/55"></div>
+          <div class="absolute inset-0 p-8 flex flex-col justify-center text-cream">
+            <p class="font-display text-2xl">Vous avez d'autres questions ?</p>
+            <p class="font-serif text-lg text-cream/80 mt-2 mb-5">Notre équipe se tient à votre disposition.</p>
+            <a href="tel:+33679785320" class="btn-pill self-start bg-cream text-cocoa text-[11px] tracking-[0.16em] uppercase px-6 py-2.5 font-medium">Contactez-nous</a>
+          </div>
+        </div>
+      </div>
+      <div class="space-y-3">
+        <div class="faq-item reveal rounded-2xl bg-white/50 border border-chestnut/12 overflow-hidden open">
+          <button class="faq-toggle w-full flex items-center justify-between text-left px-7 py-6"><span class="font-display text-xl lg:text-2xl text-cocoa">Faut-il prendre rendez-vous ?</span><span class="faq-icon text-chestnut text-2xl font-light ml-4">+</span></button>
+          <div class="faq-answer"><p class="px-7 pb-6 font-serif text-lg text-cocoa/65 leading-relaxed">Oui, nous travaillons exclusivement sur rendez-vous pour vous garantir un accueil personnalisé. La réservation se fait en ligne sur Planity, 24h/24.</p></div>
+        </div>
+        <div class="faq-item reveal reveal-d1 rounded-2xl bg-white/50 border border-chestnut/12 overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between text-left px-7 py-6"><span class="font-display text-xl lg:text-2xl text-cocoa">Où êtes-vous situés ?</span><span class="faq-icon text-chestnut text-2xl font-light ml-4">+</span></button>
+          <div class="faq-answer"><p class="px-7 pb-6 font-serif text-lg text-cocoa/65 leading-relaxed">Au 1 Avenue de la Paix, 54400 Longwy — à proximité immédiate du Luxembourg et de la Belgique.</p></div>
+        </div>
+        <div class="faq-item reveal reveal-d2 rounded-2xl bg-white/50 border border-chestnut/12 overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between text-left px-7 py-6"><span class="font-display text-xl lg:text-2xl text-cocoa">Quels sont vos horaires ?</span><span class="faq-icon text-chestnut text-2xl font-light ml-4">+</span></button>
+          <div class="faq-answer"><p class="px-7 pb-6 font-serif text-lg text-cocoa/65 leading-relaxed">Du mardi au samedi. Les créneaux en temps réel sont consultables sur notre page Planity.</p></div>
+        </div>
+        <div class="faq-item reveal reveal-d3 rounded-2xl bg-white/50 border border-chestnut/12 overflow-hidden">
+          <button class="faq-toggle w-full flex items-center justify-between text-left px-7 py-6"><span class="font-display text-xl lg:text-2xl text-cocoa">Proposez-vous des forfaits ?</span><span class="faq-icon text-chestnut text-2xl font-light ml-4">+</span></button>
+          <div class="faq-answer"><p class="px-7 pb-6 font-serif text-lg text-cocoa/65 leading-relaxed">Oui, des forfaits et soins combinés sont disponibles. Parlez-en lors de votre rendez-vous pour une recommandation sur-mesure.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AVIS (carousel) ============ -->
+  <section id="avis" class="px-6 lg:px-10 py-24 lg:py-32">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="reveal inline-block rounded-full px-4 py-1.5 bg-powder/40 text-chestnut text-[10px] tracking-luxe uppercase mb-5">✦ Témoignages</p>
+      <h2 class="reveal reveal-d1 font-display text-4xl lg:text-6xl text-cocoa mb-3">Nos avis clients</h2>
+      <p class="reveal reveal-d1 text-gold text-2xl tracking-[0.25em]">★★★★★</p>
+      <p class="reveal reveal-d1 text-sm tracking-[0.14em] uppercase text-cocoa/45 mb-12">5/5 · 22 avis Planity</p>
+
+      <div class="reveal reveal-d2 overflow-hidden">
+        <div class="rev-track">
+          <div class="rev-card px-2"><p class="font-serif text-2xl lg:text-3xl italic leading-relaxed text-cocoa/80">"Merci à Sabrina et Alicia, super agréables et professionnelles, je recommande vivement !"</p><p class="mt-7 text-sm tracking-[0.16em] uppercase text-chestnut">— Camille P.</p></div>
+          <div class="rev-card px-2"><p class="font-serif text-2xl lg:text-3xl italic leading-relaxed text-cocoa/80">"Je recommande +++ super institut ! Merci Sabrina, je suis ravie."</p><p class="mt-7 text-sm tracking-[0.16em] uppercase text-chestnut">— Steph S.</p></div>
+          <div class="rev-card px-2"><p class="font-serif text-2xl lg:text-3xl italic leading-relaxed text-cocoa/80">"L'incroyable esthéticienne, à deux pas de chez moi. LOVE !"</p><p class="mt-7 text-sm tracking-[0.16em] uppercase text-chestnut">— Annabelle B.</p></div>
+        </div>
+      </div>
+      <div class="flex items-center justify-center gap-4 mt-10">
+        <button data-rev-prev class="w-11 h-11 rounded-full border border-chestnut/30 text-chestnut flex items-center justify-center hover:bg-chestnut hover:text-cream transition-all duration-500" aria-label="Précédent"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button data-rev-next class="w-11 h-11 rounded-full border border-chestnut/30 text-chestnut flex items-center justify-center hover:bg-chestnut hover:text-cream transition-all duration-500" aria-label="Suivant"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRENEZ RENDEZ-VOUS (bandeau contact) ============ -->
+  <section class="px-3 sm:px-4 py-10">
+    <div class="mx-auto max-w-[1500px] rounded-[2.5rem] bg-gradient-to-br from-powder/60 via-sand/50 to-powder/40 overflow-hidden grid lg:grid-cols-2 items-center">
+      <div class="reveal p-10 lg:p-20">
+        <h2 class="font-display text-4xl lg:text-6xl text-cocoa leading-[1.05]">Prenez<br>rendez-vous.</h2>
+        <p class="mt-6 font-serif text-xl text-cocoa/70">Réservation en ligne 24h/24, confirmation immédiate.</p>
+        <a href="https://www.planity.com/maison-mohya-54400-longwy" target="_blank" rel="noopener"
+           class="btn-pill mt-9 bg-cocoa text-cream text-[11px] tracking-[0.16em] uppercase pl-7 pr-2 py-3.5 font-semibold">
+          Réserver sur Planity <span class="ico bg-cream/15"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        </a>
+      </div>
+      <div class="reveal reveal-d1 relative h-72 lg:h-[440px]">
+        <img src="images/institut-rdv.jpg" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=80'" alt="" class="absolute inset-0 w-full h-full object-cover">
+        <div class="absolute inset-0 bg-cocoa/40"></div>
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-cream px-6">
+          <p class="text-[10px] tracking-luxe uppercase text-cream/80 mb-3">✦ Contactez-nous</p>
+          <p class="font-display text-2xl lg:text-3xl">06 79 78 53 20</p>
+          <p class="font-serif text-lg mt-2 text-cream/85">1 Avenue de la Paix, 54400 Longwy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-cocoa text-cream/80 pt-20 pb-10 px-6 lg:px-10">
+    <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8">
+      <div>
+        <p class="font-display text-2xl text-cream mb-5">Maison <span class="text-powder italic">Mohya</span></p>
+        <p class="font-serif text-lg leading-relaxed">L'excellence de la beauté, au cœur de Longwy.</p>
+      </div>
+      <div>
+        <p class="text-[10px] tracking-luxe uppercase text-powder mb-5">Nous trouver</p>
+        <p class="font-serif text-lg leading-relaxed">1 Avenue de la Paix<br />54400 Longwy<br /><br /><a href="tel:+33679785320" class="hover:text-powder transition-colors">06 79 78 53 20</a></p>
+      </div>
+      <div>
+        <p class="text-[10px] tracking-luxe uppercase text-powder mb-5">Suivez-nous</p>
+        <ul class="font-serif text-lg space-y-2.5">
+          <li><a href="#" class="hover:text-powder transition-colors">Instagram</a></li>
+          <li><a href="#" class="hover:text-powder transition-colors">TikTok</a></li>
+          <li><a href="https://www.planity.com/maison-mohya-54400-longwy" target="_blank" rel="noopener" class="hover:text-powder transition-colors">Planity</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-cream/15 text-center text-sm tracking-[0.1em] text-cream/50">© 2026 Maison Mohya — Tous droits réservés</div>
+  </footer>
+</body>
+</html>

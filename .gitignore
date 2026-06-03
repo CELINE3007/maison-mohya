@@ -6,3 +6,8 @@
 
 # Sauvegardes locales (git fait déjà l'historique)
 BACKUPS/
+
+# Notes internes privées (ne pas publier en ligne)
+LOOM_SCRIPT.txt
+MEMO_VENTE.txt
+NEXT_SESSION.txt
